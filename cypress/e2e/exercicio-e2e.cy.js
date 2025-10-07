@@ -11,12 +11,10 @@ context('Exercicio - Testes End-to-end - Fluxo de pedido', () => {
       E validando minha compra ao final */
 
   beforeEach(() => {
-      cy.visit('/produtos/')
+    cy.visit('/produtos/')
   });
 
-  it('Deve fazer um pedido na loja Ebac Shop de ponta a ponta', () => {
-    
-  });
-
-
+  it('Deve buscar e adicionar produto ao carrinho', () => {
+      // codigo
+    })
 })
